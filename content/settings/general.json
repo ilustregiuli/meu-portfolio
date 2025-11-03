@@ -1,0 +1,11 @@
+{
+  "siteUrl": "https://giuli.dev",
+  "darkMode": true,
+  "scrollSmooth": true,
+  "seoTitle": "Giuli - Desenvolvedor Full Stack | Portfólio",
+  "seoDescription": "Portfólio de desenvolvedor full stack especializado em React, Next.js, Node.js e soluções web modernas.",
+  "openGraphImage": "/og-image.png",
+  "favicon": "/favicon.ico"
+}
+
+

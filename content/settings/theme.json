@@ -1,0 +1,27 @@
+{
+  "colors": {
+    "brand": "#bd93f9",
+    "brandDark": "#8b5cf6",
+    "background": "#282a36",
+    "darkBackground": "#1e1f29",
+    "text": "#f8f8f2",
+    "textDark": "#6272a4",
+    "accent": "#ff79c6",
+    "accent2": "#50fa7b",
+    "warning": "#ffb86c",
+    "error": "#ff5555"
+  },
+  "header": {
+    "sticky": true,
+    "transparent": true,
+    "logoAlign": "left",
+    "showThemeToggle": false
+  },
+  "footer": {
+    "showSocial": true,
+    "showNewsletter": false,
+    "copyright": "© 2025 Giuli. Todos os direitos reservados."
+  }
+}
+
+

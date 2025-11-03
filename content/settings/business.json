@@ -1,0 +1,15 @@
+{
+  "brandName": "Giuli - Portfólio",
+  "brandTagline": "Desenvolvedor Full Stack apaixonado por criar soluções inovadoras",
+  "brandEmail": "contato@giuli.dev",
+  "brandPhone": "+55 11 99999-9999",
+  "brandLogo": "/logo.png",
+  "social": {
+    "github": "https://github.com/seu-usuario",
+    "linkedin": "https://linkedin.com/in/seu-usuario",
+    "instagram": "https://instagram.com/seu-usuario",
+    "whatsapp": "https://wa.me/5511999999999"
+  }
+}
+
+

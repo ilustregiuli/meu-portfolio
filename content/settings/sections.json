@@ -1,0 +1,129 @@
+{
+  "topRibbon": {
+    "enabled": false,
+    "message": "🎉 Disponível para novos projetos!",
+    "closeable": true
+  },
+  "hero": {
+    "title": "Desenvolvedor Full Stack",
+    "subtitle": "Criando experiências digitais excepcionais com código limpo e soluções inovadoras",
+    "ctaPrimary": "Ver Projetos",
+    "ctaSecondary": "Entre em Contato",
+    "image": "/hero-image.png",
+    "stats": [
+      { "number": "50+", "label": "Projetos" },
+      { "number": "5+", "label": "Anos de Experiência" },
+      { "number": "100%", "label": "Dedicação" }
+    ]
+  },
+  "about": {
+    "title": "Sobre Mim",
+    "content": "Sou um desenvolvedor full stack apaixonado por transformar ideias em realidade através de código. Especializado em React, Next.js, Node.js e tecnologias modernas, busco sempre criar soluções elegantes e eficientes.\n\nCom experiência em desenvolvimento web, mobile e APIs, trabalho para entregar produtos que não apenas funcionam, mas que encantam usuários e resolvem problemas reais.",
+    "image": "/about-image.png",
+    "skills": [
+      "React & Next.js",
+      "Node.js & Express",
+      "TypeScript",
+      "Python",
+      "PostgreSQL & MongoDB",
+      "AWS & Docker"
+    ]
+  },
+  "features": {
+    "title": "Tecnologias & Habilidades",
+    "subtitle": "Ferramentas que uso para criar soluções incríveis",
+    "items": [
+      {
+        "icon": "FiCode",
+        "title": "Frontend Moderno",
+        "description": "React, Next.js, TypeScript, Tailwind CSS e muito mais"
+      },
+      {
+        "icon": "FiServer",
+        "title": "Backend Robusto",
+        "description": "Node.js, Express, Python, APIs REST e GraphQL"
+      },
+      {
+        "icon": "FiDatabase",
+        "title": "Banco de Dados",
+        "description": "PostgreSQL, MongoDB, Redis e otimização de queries"
+      },
+      {
+        "icon": "FiCloud",
+        "title": "Cloud & DevOps",
+        "description": "AWS, Docker, CI/CD, deploy automatizado"
+      },
+      {
+        "icon": "FiSmartphone",
+        "title": "Mobile",
+        "description": "React Native e desenvolvimento multiplataforma"
+      },
+      {
+        "icon": "FiZap",
+        "title": "Performance",
+        "description": "Otimização, SEO, Core Web Vitals e PWA"
+      }
+    ]
+  },
+  "projects": {
+    "title": "Projetos em Destaque",
+    "subtitle": "Alguns dos projetos que desenvolvi",
+    "items": [
+      {
+        "name": "E-commerce Platform",
+        "description": "Plataforma completa de e-commerce com pagamentos, carrinho e dashboard administrativo",
+        "tech": ["Next.js", "Node.js", "PostgreSQL", "Stripe"],
+        "image": "/project-1.jpg",
+        "link": "https://github.com",
+        "github": "https://github.com"
+      },
+      {
+        "name": "SaaS Dashboard",
+        "description": "Dashboard analítico para SaaS com gráficos em tempo real e gestão de usuários",
+        "tech": ["React", "TypeScript", "GraphQL", "MongoDB"],
+        "image": "/project-2.jpg",
+        "link": "https://github.com",
+        "github": "https://github.com"
+      },
+      {
+        "name": "API RESTful",
+        "description": "API robusta com autenticação JWT, rate limiting e documentação completa",
+        "tech": ["Node.js", "Express", "MongoDB", "JWT"],
+        "image": "/project-3.jpg",
+        "link": "https://github.com",
+        "github": "https://github.com"
+      }
+    ]
+  },
+  "testimonials": {
+    "title": "Depoimentos",
+    "items": [
+      {
+        "name": "João Silva",
+        "role": "CEO, TechStart",
+        "rating": 5,
+        "text": "Trabalho excepcional! Entregou exatamente o que prometeu, com código limpo e documentação completa."
+      },
+      {
+        "name": "Maria Santos",
+        "role": "Product Manager, InovaCorp",
+        "rating": 5,
+        "text": "Profissional dedicado e competente. Superou todas as expectativas do projeto."
+      },
+      {
+        "name": "Pedro Oliveira",
+        "role": "CTO, Digital Solutions",
+        "rating": 5,
+        "text": "Desenvolvedor de alto nível. Recomendo sem hesitação para qualquer projeto."
+      }
+    ]
+  },
+  "cta": {
+    "title": "Vamos trabalhar juntos?",
+    "subtitle": "Estou sempre aberto a discutir novos projetos e oportunidades",
+    "button": "Entre em Contato",
+    "secondaryText": "Respondo em até 24 horas."
+  }
+}
+
+
