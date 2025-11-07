@@ -1,15 +1,15 @@
 {
   "colors": {
-    "brand": "#bd93f9",
-    "brandDark": "#8b5cf6",
-    "background": "#282a36",
-    "darkBackground": "#1e1f29",
-    "text": "#f8f8f2",
-    "textDark": "#6272a4",
-    "accent": "#ff79c6",
-    "accent2": "#50fa7b",
-    "warning": "#ffb86c",
-    "error": "#ff5555"
+    "brand": "#6366f1",
+    "brandDark": "#4f46e5",
+    "background": "#0f172a",
+    "darkBackground": "#1e293b",
+    "text": "#f1f5f9",
+    "textDark": "#94a3b8",
+    "accent": "#06b6d4",
+    "accent2": "#10b981",
+    "warning": "#f59e0b",
+    "error": "#ef4444"
   },
   "header": {
     "sticky": true,
@@ -23,5 +23,3 @@
     "copyright": "© 2025 Giuli. Todos os direitos reservados."
   }
 }
-
-

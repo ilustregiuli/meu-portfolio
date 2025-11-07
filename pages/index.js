@@ -21,7 +21,6 @@ export default function Home({ settings }) {
       {/* HERO */}
       <PageSection 
         id="hero" 
-        bgColor="bg-gradient-to-b from-[#282a36] to-[#1e1f29]" 
         vPadding="py-32 md:py-40"
       >
         <motion.div
@@ -30,10 +29,17 @@ export default function Home({ settings }) {
           transition={{ duration: 0.6 }}
           className="text-center"
         >
-          <h1 className="text-5xl md:text-7xl font-bold mb-6 bg-gradient-to-r from-[#bd93f9] via-[#ff79c6] to-[#50fa7b] bg-clip-text text-transparent">
+          <h1 
+            className="text-5xl md:text-7xl font-bold mb-6 bg-clip-text text-transparent"
+            style={{
+              background: `linear-gradient(to right, var(--color-brand), var(--color-accent), var(--color-accent2))`,
+              WebkitBackgroundClip: 'text',
+              WebkitTextFillColor: 'transparent'
+            }}
+          >
             {settings.sections.hero.title}
           </h1>
-          <p className="text-xl md:text-2xl mb-8 max-w-3xl mx-auto text-[#6272a4]">
+          <p className="text-xl md:text-2xl mb-8 max-w-3xl mx-auto" style={{ color: 'var(--color-text-dark)' }}>
             {settings.sections.hero.subtitle}
           </p>
           <div className="flex flex-col sm:flex-row justify-center gap-4 mb-12">
@@ -55,10 +61,10 @@ export default function Home({ settings }) {
                 transition={{ delay: 0.3 + i * 0.1, duration: 0.5 }}
                 className="text-center"
               >
-                <div className="text-3xl md:text-4xl font-bold text-[#bd93f9] mb-2">
+                <div className="text-3xl md:text-4xl font-bold mb-2" style={{ color: 'var(--color-brand)' }}>
                   {stat.number}
                 </div>
-                <div className="text-sm md:text-base text-[#6272a4]">
+                <div className="text-sm md:text-base" style={{ color: 'var(--color-text-dark)' }}>
                   {stat.label}
                 </div>
               </motion.div>
@@ -78,7 +84,7 @@ export default function Home({ settings }) {
           >
             <div className="prose prose-invert max-w-none">
               {settings.sections.about.content.split('\n\n').map((paragraph, i) => (
-                <p key={i} className="text-[#6272a4] mb-4 text-lg leading-relaxed">
+                <p key={i} className="mb-4 text-lg leading-relaxed" style={{ color: 'var(--color-text-dark)' }}>
                   {paragraph}
                 </p>
               ))}
@@ -86,12 +92,23 @@ export default function Home({ settings }) {
             
             {/* Skills */}
             <div className="mt-8">
-              <h3 className="text-xl font-bold text-[#f8f8f2] mb-4">Principais Skills</h3>
+              <h3 className="text-xl font-bold mb-4" style={{ color: 'var(--color-text)' }}>Principais Skills</h3>
               <div className="flex flex-wrap gap-3">
                 {settings.sections.about.skills.map((skill, i) => (
                   <span
                     key={i}
-                    className="px-4 py-2 bg-[#1e1f29] border border-[#44475a] rounded-lg text-[#bd93f9] hover:border-[#bd93f9] transition-colors"
+                    className="px-4 py-2 border rounded-lg transition-colors"
+                    style={{
+                      backgroundColor: 'var(--color-dark-background)',
+                      borderColor: 'var(--color-text-dark)',
+                      color: 'var(--color-brand)'
+                    }}
+                    onMouseEnter={(e) => {
+                      e.currentTarget.style.borderColor = 'var(--color-brand)';
+                    }}
+                    onMouseLeave={(e) => {
+                      e.currentTarget.style.borderColor = 'var(--color-text-dark)';
+                    }}
                   >
                     {skill}
                   </span>
@@ -107,8 +124,13 @@ export default function Home({ settings }) {
             transition={{ duration: 0.6 }}
             className="relative"
           >
-            <div className="w-full h-96 bg-gradient-to-br from-[#bd93f9] via-[#ff79c6] to-[#50fa7b] opacity-20 rounded-lg flex items-center justify-center">
-              <FiCode size={120} className="text-[#bd93f9] opacity-50" />
+            <div 
+              className="w-full h-96 opacity-20 rounded-lg flex items-center justify-center"
+              style={{
+                background: `linear-gradient(to bottom right, var(--color-brand), var(--color-accent), var(--color-accent2))`
+              }}
+            >
+              <FiCode size={120} style={{ color: 'var(--color-brand)', opacity: 0.5 }} />
             </div>
           </motion.div>
         </div>
@@ -119,7 +141,6 @@ export default function Home({ settings }) {
         id="features" 
         title={settings.sections.features.title}
         subtitle={settings.sections.features.subtitle}
-        bgColor="bg-[#1e1f29]"
       >
         <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
           {settings.sections.features.items.map((feature, i) => (
@@ -161,7 +182,6 @@ export default function Home({ settings }) {
       <PageSection 
         id="testimonials" 
         title={settings.sections.testimonials.title}
-        bgColor="bg-[#1e1f29]"
       >
         <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
           {settings.sections.testimonials.items.map((testimonial, i) => (
@@ -181,7 +201,6 @@ export default function Home({ settings }) {
       {/* CTA FINAL */}
       <PageSection 
         id="cta" 
-        bgColor="bg-gradient-to-b from-[#1e1f29] to-[#282a36]" 
         vPadding="py-20 md:py-32"
       >
         <motion.div
@@ -191,16 +210,23 @@ export default function Home({ settings }) {
           transition={{ duration: 0.6 }}
           className="text-center"
         >
-          <h2 className="text-4xl md:text-5xl font-bold mb-4 bg-gradient-to-r from-[#bd93f9] to-[#ff79c6] bg-clip-text text-transparent">
+          <h2 
+            className="text-4xl md:text-5xl font-bold mb-4 bg-clip-text text-transparent"
+            style={{
+              background: `linear-gradient(to right, var(--color-brand), var(--color-accent))`,
+              WebkitBackgroundClip: 'text',
+              WebkitTextFillColor: 'transparent'
+            }}
+          >
             {settings.sections.cta.title}
           </h2>
-          <p className="text-xl mb-8 text-[#6272a4] max-w-2xl mx-auto">
+          <p className="text-xl mb-8 max-w-2xl mx-auto" style={{ color: 'var(--color-text-dark)' }}>
             {settings.sections.cta.subtitle}
           </p>
           <CtaButton variant="primary" href={`mailto:${settings.business.brandEmail}`}>
             {settings.sections.cta.button}
           </CtaButton>
-          <p className="text-sm mt-6 text-[#6272a4]">
+          <p className="text-sm mt-6" style={{ color: 'var(--color-text-dark)' }}>
             {settings.sections.cta.secondaryText}
           </p>
         </motion.div>

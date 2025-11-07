@@ -24,19 +24,28 @@ export default function Header({ settings }) {
     { label: 'Contato', href: '#cta' }
   ];
 
+  const headerStyle = isScrolled
+    ? {
+        backgroundColor: 'var(--color-header-bg, rgba(15, 23, 42, 0.95))',
+        backdropFilter: 'blur(12px)',
+        borderBottom: '1px solid var(--color-text-dark)',
+        boxShadow: '0 10px 15px -3px rgba(0, 0, 0, 0.1)'
+      }
+    : { backgroundColor: 'transparent' };
+
   return (
     <header
-      className={`fixed top-0 left-0 right-0 z-50 transition-all duration-300 ${
-        isScrolled
-          ? 'bg-[#1e1f29]/95 backdrop-blur-md border-b border-[#44475a] shadow-lg'
-          : 'bg-transparent'
-      }`}
+      className="fixed top-0 left-0 right-0 z-50 transition-all duration-300"
+      style={headerStyle}
     >
       <nav className="max-w-7xl mx-auto px-4 md:px-8 py-4">
         <div className="flex items-center justify-between">
           <a
             href="#hero"
-            className="text-xl font-bold text-[#f8f8f2] hover:text-[#bd93f9] transition-colors"
+            className="text-xl font-bold transition-colors"
+            style={{ color: 'var(--color-text)' }}
+            onMouseEnter={(e) => e.currentTarget.style.color = 'var(--color-brand)'}
+            onMouseLeave={(e) => e.currentTarget.style.color = 'var(--color-text)'}
           >
             {settings.business.brandName}
           </a>
@@ -47,7 +56,10 @@ export default function Header({ settings }) {
               <a
                 key={item.href}
                 href={item.href}
-                className="text-[#6272a4] hover:text-[#bd93f9] transition-colors font-medium"
+                className="transition-colors font-medium"
+                style={{ color: 'var(--color-text-dark)' }}
+                onMouseEnter={(e) => e.currentTarget.style.color = 'var(--color-brand)'}
+                onMouseLeave={(e) => e.currentTarget.style.color = 'var(--color-text-dark)'}
               >
                 {item.label}
               </a>
@@ -59,7 +71,8 @@ export default function Header({ settings }) {
 
           {/* Mobile Menu Button */}
           <button
-            className="md:hidden text-[#f8f8f2]"
+            className="md:hidden"
+            style={{ color: 'var(--color-text)' }}
             onClick={() => setIsMobileMenuOpen(!isMobileMenuOpen)}
             aria-label="Menu"
           >
@@ -75,7 +88,11 @@ export default function Header({ settings }) {
             initial={{ opacity: 0, height: 0 }}
             animate={{ opacity: 1, height: 'auto' }}
             exit={{ opacity: 0, height: 0 }}
-            className="md:hidden bg-[#1e1f29] border-t border-[#44475a]"
+            className="md:hidden border-t"
+            style={{ 
+              backgroundColor: 'var(--color-dark-background)',
+              borderColor: 'var(--color-text-dark)'
+            }}
           >
             <div className="px-4 py-4 space-y-4">
               {navItems.map((item) => (
@@ -83,7 +100,10 @@ export default function Header({ settings }) {
                   key={item.href}
                   href={item.href}
                   onClick={() => setIsMobileMenuOpen(false)}
-                  className="block text-[#6272a4] hover:text-[#bd93f9] transition-colors font-medium py-2"
+                  className="block transition-colors font-medium py-2"
+                  style={{ color: 'var(--color-text-dark)' }}
+                  onMouseEnter={(e) => e.currentTarget.style.color = 'var(--color-brand)'}
+                  onMouseLeave={(e) => e.currentTarget.style.color = 'var(--color-text-dark)'}
                 >
                   {item.label}
                 </a>

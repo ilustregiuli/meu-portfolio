@@ -10,48 +10,49 @@ export default function Footer({ settings }) {
   };
 
   return (
-    <footer className="bg-[#1e1f29] border-t border-[#44475a] py-12">
+    <footer 
+      className="border-t py-12"
+      style={{ 
+        backgroundColor: 'var(--color-dark-background)',
+        borderColor: 'var(--color-text-dark)'
+      }}
+    >
       <div className="max-w-7xl mx-auto px-4 md:px-8">
         <div className="grid md:grid-cols-3 gap-8 mb-8">
           {/* Brand */}
           <div>
-            <h3 className="text-xl font-bold text-[#f8f8f2] mb-2">
+            <h3 className="text-xl font-bold mb-2" style={{ color: 'var(--color-text)' }}>
               {settings.business.brandName}
             </h3>
-            <p className="text-[#6272a4] text-sm">{settings.business.brandTagline}</p>
+            <p className="text-sm" style={{ color: 'var(--color-text-dark)' }}>{settings.business.brandTagline}</p>
           </div>
 
           {/* Links */}
           <div>
-            <h4 className="font-semibold text-[#f8f8f2] mb-4">Links Rápidos</h4>
+            <h4 className="font-semibold mb-4" style={{ color: 'var(--color-text)' }}>Links Rápidos</h4>
             <ul className="space-y-2">
-              <li>
-                <a href="#about" className="text-[#6272a4] hover:text-[#bd93f9] transition-colors text-sm">
-                  Sobre
-                </a>
-              </li>
-              <li>
-                <a href="#features" className="text-[#6272a4] hover:text-[#bd93f9] transition-colors text-sm">
-                  Habilidades
-                </a>
-              </li>
-              <li>
-                <a href="#projects" className="text-[#6272a4] hover:text-[#bd93f9] transition-colors text-sm">
-                  Projetos
-                </a>
-              </li>
-              <li>
-                <a href="#cta" className="text-[#6272a4] hover:text-[#bd93f9] transition-colors text-sm">
-                  Contato
-                </a>
-              </li>
+              {['about', 'features', 'projects', 'cta'].map((section) => (
+                <li key={section}>
+                  <a 
+                    href={`#${section}`} 
+                    className="transition-colors text-sm"
+                    style={{ color: 'var(--color-text-dark)' }}
+                    onMouseEnter={(e) => e.currentTarget.style.color = 'var(--color-brand)'}
+                    onMouseLeave={(e) => e.currentTarget.style.color = 'var(--color-text-dark)'}
+                  >
+                    {section === 'about' ? 'Sobre' : 
+                     section === 'features' ? 'Habilidades' :
+                     section === 'projects' ? 'Projetos' : 'Contato'}
+                  </a>
+                </li>
+              ))}
             </ul>
           </div>
 
           {/* Social */}
           {settings.theme.footer.showSocial && (
             <div>
-              <h4 className="font-semibold text-[#f8f8f2] mb-4">Redes Sociais</h4>
+              <h4 className="font-semibold mb-4" style={{ color: 'var(--color-text)' }}>Redes Sociais</h4>
               <div className="flex gap-4">
                 {Object.entries(settings.business.social).map(([key, url]) => {
                   const Icon = socialIcons[key];
@@ -62,7 +63,10 @@ export default function Footer({ settings }) {
                       href={url}
                       target="_blank"
                       rel="noopener noreferrer"
-                      className="text-[#6272a4] hover:text-[#bd93f9] transition-colors"
+                      className="transition-colors"
+                      style={{ color: 'var(--color-text-dark)' }}
+                      onMouseEnter={(e) => e.currentTarget.style.color = 'var(--color-brand)'}
+                      onMouseLeave={(e) => e.currentTarget.style.color = 'var(--color-text-dark)'}
                       aria-label={key}
                     >
                       <Icon size={24} />
@@ -73,7 +77,10 @@ export default function Footer({ settings }) {
               <div className="mt-4">
                 <a
                   href={`mailto:${settings.business.brandEmail}`}
-                  className="flex items-center gap-2 text-[#6272a4] hover:text-[#bd93f9] transition-colors text-sm"
+                  className="flex items-center gap-2 transition-colors text-sm"
+                  style={{ color: 'var(--color-text-dark)' }}
+                  onMouseEnter={(e) => e.currentTarget.style.color = 'var(--color-brand)'}
+                  onMouseLeave={(e) => e.currentTarget.style.color = 'var(--color-text-dark)'}
                 >
                   <FiMail size={16} />
                   {settings.business.brandEmail}
@@ -83,8 +90,8 @@ export default function Footer({ settings }) {
           )}
         </div>
 
-        <div className="border-t border-[#44475a] pt-8 text-center">
-          <p className="text-[#6272a4] text-sm">
+        <div className="border-t pt-8 text-center" style={{ borderColor: 'var(--color-text-dark)' }}>
+          <p className="text-sm" style={{ color: 'var(--color-text-dark)' }}>
             {settings.theme.footer.copyright}
           </p>
         </div>
@@ -92,5 +99,7 @@ export default function Footer({ settings }) {
     </footer>
   );
 }
+
+
 
 

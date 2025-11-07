@@ -19,7 +19,7 @@ export default function Layout({ children, settings }) {
         <meta property="og:type" content="website" />
       </Head>
 
-      <div className="min-h-screen bg-[#282a36] text-[#f8f8f2]">
+      <div className="min-h-screen" style={{ backgroundColor: 'var(--color-background)', color: 'var(--color-text)' }}>
         <Header settings={settings} />
         <main>{children}</main>
         <Footer settings={settings} />
@@ -27,5 +27,7 @@ export default function Layout({ children, settings }) {
     </>
   );
 }
+
+
 
 

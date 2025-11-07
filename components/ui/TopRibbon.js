@@ -23,7 +23,13 @@ export default function TopRibbon({ message, closeable = true }) {
   if (!isVisible) return null;
 
   return (
-    <div className="bg-[#bd93f9] text-[#282a36] py-2 px-4 relative">
+    <div 
+      className="py-2 px-4 relative"
+      style={{
+        backgroundColor: 'var(--color-brand)',
+        color: 'var(--color-background)'
+      }}
+    >
       <div className="max-w-7xl mx-auto flex items-center justify-center">
         <p className="text-sm font-medium">{message}</p>
         {closeable && (

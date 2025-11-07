@@ -9,27 +9,47 @@ export default function TestimonialCard({ name, role, rating, text }) {
     .slice(0, 2);
 
   return (
-    <div className="bg-[#1e1f29] p-6 rounded-lg border border-[#44475a] hover:border-[#bd93f9] transition-all duration-300">
+    <div 
+      className="p-6 rounded-lg border transition-all duration-300"
+      style={{ 
+        backgroundColor: 'var(--color-dark-background)',
+        borderColor: 'var(--color-text-dark)'
+      }}
+      onMouseEnter={(e) => {
+        e.currentTarget.style.borderColor = 'var(--color-brand)';
+      }}
+      onMouseLeave={(e) => {
+        e.currentTarget.style.borderColor = 'var(--color-text-dark)';
+      }}
+    >
       <div className="flex items-center mb-4">
-        <div className="w-12 h-12 rounded-full bg-[#bd93f9] flex items-center justify-center text-[#282a36] font-bold text-lg mr-4">
+        <div 
+          className="w-12 h-12 rounded-full flex items-center justify-center font-bold text-lg mr-4"
+          style={{
+            backgroundColor: 'var(--color-brand)',
+            color: 'var(--color-background)'
+          }}
+        >
           {initials}
         </div>
         <div>
-          <h4 className="font-bold text-[#f8f8f2]">{name}</h4>
-          <p className="text-sm text-[#6272a4]">{role}</p>
+          <h4 className="font-bold" style={{ color: 'var(--color-text)' }}>{name}</h4>
+          <p className="text-sm" style={{ color: 'var(--color-text-dark)' }}>{role}</p>
         </div>
       </div>
-      <div className="flex mb-3 text-[#ffb86c]">
+      <div className="flex mb-3" style={{ color: 'var(--color-warning)' }}>
         {[...Array(rating)].map((_, i) => (
           <FiStar key={i} className="fill-current" />
         ))}
       </div>
-      <p className="text-[#f8f8f2] italic relative pl-6">
-        <span className="absolute left-0 text-4xl text-[#bd93f9] opacity-30">"</span>
+      <p className="italic relative pl-6" style={{ color: 'var(--color-text)' }}>
+        <span className="absolute left-0 text-4xl opacity-30" style={{ color: 'var(--color-brand)' }}>"</span>
         {text}
       </p>
     </div>
   );
 }
+
+
 
 
